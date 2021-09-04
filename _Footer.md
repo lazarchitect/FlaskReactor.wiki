@@ -1,0 +1,3 @@
+### Regarding TODOs
+Each TODO should be a small code change that can be handled in... lets say under an hour. If a TODO is more complex, it probably deserves its own issue.
+TODOs should also be handled relatively quickly after being created - creating a TODO and then leaving it for days or weeks is bad practice. zero tracking, priority, labels, etc. As a practice, from now on, the master branch should not have any TODOs on it.
